@@ -155,3 +155,36 @@ img{ opacity:0.96; }
   .bb-ad-tag{top:8px;left:8px;}
   .bb-ad-close{top:8px;right:8px;padding:4px 8px;}
 }
+
+/* === b&b logo (replaces the text wordmark everywhere) === */
+.bb-logo, a.brand.has-logo-image{
+  display:inline-block !important;
+  width:78px; height:32px;
+  font-size:0 !important; line-height:0 !important; color:transparent !important;
+  background:url("./uploads/2026/10/bb-logo.svg") no-repeat left center / contain !important;
+  letter-spacing:0 !important;
+}
+.bb-logo span, .bb-wordmark{ display:none !important; }
+
+/* === Blog posts: no BIMaturity banner === */
+body:has(.post-body) .bb-ad-banner-wrap,
+body:has(.single-content) .bb-ad-banner-wrap{ display:none !important; }
+
+/* === YouTube video embeds and playlist CTA === */
+.bb-video{margin:32px 0;}
+.bb-video-link,.bb-video iframe{display:block;position:relative;width:100%;aspect-ratio:16/9;border:1px solid #1e1e1e;border-radius:8px;overflow:hidden;background:#0d0d0d;}
+.bb-video-link img{width:100%;height:100%;object-fit:cover;display:block;opacity:.85;}
+.bb-play{position:absolute;left:50%;top:50%;width:68px;height:68px;margin:-34px 0 0 -34px;border-radius:50%;background:#22C55E;}
+.bb-play::after{content:"";position:absolute;left:27px;top:20px;border-style:solid;border-width:14px 0 14px 22px;border-color:transparent transparent transparent #0a0a0a;}
+.bb-video figcaption{font-size:14px;color:#a8a8a8;margin-top:10px;line-height:1.5;}
+.bb-video figcaption strong{color:#fff;}
+.bb-yt-cta{max-width:672px;margin:28px auto;padding:28px;border:1px solid #1e1e1e;border-radius:8px;background:#0d0d0d;}
+.bb-yt-cta .label{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#22C55E;margin-bottom:8px;}
+.bb-yt-cta h3{font-family:'Space Grotesk',sans-serif;color:#fff;font-size:22px;margin:0 0 8px;}
+.bb-yt-cta p{color:#a8a8a8;font-size:15px;line-height:1.6;margin:0 0 18px;}
+.bb-btn-yt{display:inline-block;font-family:'Inter',sans-serif;font-weight:600;font-size:13px;padding:10px 20px;border-radius:6px;text-decoration:none;background:#22C55E;color:#0a0a0a !important;}
+.bb-yt-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:22px;}
+.bb-yt-card{display:block;text-decoration:none;color:#d4d4d4;font-size:14px;line-height:1.4;}
+.bb-yt-card img{width:100%;max-width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border:1px solid #1e1e1e;border-radius:8px;display:block;margin-bottom:8px;}
+@media (hover:hover){.bb-yt-card:hover{color:#22C55E;}.bb-btn-yt:hover{filter:brightness(1.1);}}
+@media (max-width:600px){.bb-yt-row{grid-template-columns:minmax(0,1fr);}.bb-yt-cta{padding:20px;}}

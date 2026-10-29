@@ -22,6 +22,23 @@ document.addEventListener('DOMContentLoaded', function(){
     });
   }
 
+
+  // YouTube facade: swap thumbnail for the player on click (no YouTube JS until needed)
+  document.querySelectorAll('.bb-video').forEach(function(fig){
+    var link = fig.querySelector('.bb-video-link');
+    if (!link) return;
+    link.addEventListener('click', function(e){
+      e.preventDefault();
+      var id = fig.getAttribute('data-yt'), start = fig.getAttribute('data-start') || '0';
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0' + (start !== '0' ? '&start=' + start : '');
+      f.title = 'YouTube video player';
+      f.allow = 'accelerometer; autoplay; encrypted-media; picture-in-picture; fullscreen';
+      f.allowFullscreen = true;
+      link.replaceWith(f);
+    });
+  });
+
   var prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   document.querySelectorAll('.entry-content > *, .kb-row-layout-wrap').forEach(function(el){
