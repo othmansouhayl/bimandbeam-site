@@ -1,0 +1,14 @@
+ISO-10303-21;
+HEADER;
+FILE_DESCRIPTION(('ViewDefinition [CoordinationView]'),'2;1');
+FILE_NAME('','2026-12-29T14:54:35',(''),(''),'IfcOpenShell 0.9.0post1+b5e509b','IfcOpenShell 0.9.0post1+b5e509b','');
+FILE_SCHEMA(('IFC4'));
+ENDSEC;
+DATA;
+#1=IFCPROJECT('3vrHxuYf97h8G61S8ecYf2',$,'Door test',$,$,$,$,$,$);
+#2=IFCDOOR('3QpOHM50D3YgJUANr9J7$i',$,'Door A',$,$,$,$,$,$,$,$,$,$);
+#3=IFCPROPERTYSINGLEVALUE('FireRating',$,IFCLABEL('EI30'),$);
+#4=IFCPROPERTYSET('25Tmdwks95DOAvjTKq0E6o',$,'Pset_DoorCommon',$,(#3));
+#5=IFCRELDEFINESBYPROPERTIES('1NP9OIbRT1LxA1vvVpndUt',$,$,$,(#2),#4);
+ENDSEC;
+END-ISO-10303-21;
