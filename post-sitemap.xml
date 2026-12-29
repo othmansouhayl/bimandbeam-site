@@ -1,6 +1,58 @@
 <?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="https://bimandbeam.com/main-sitemap.xsl"?>
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 	<url>
+		<loc>https://bimandbeam.com/2022/01/bim-3d-coordination-history-workflow-html/</loc>
+		<lastmod>2026-12-29T13:49:19+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://bimandbeam.com/2022/02/what-is-workset-in-revit-html/</loc>
+		<lastmod>2026-12-29T13:49:19+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://bimandbeam.com/2022/12/iso-19650-bim-steps-of-implementation/</loc>
+		<lastmod>2026-12-29T13:49:19+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://bimandbeam.com/2022/12/scope-box-greyed-out-revit-in-view-property/</loc>
+		<lastmod>2026-12-29T13:49:19+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://bimandbeam.com/2023/01/create-exploded-axo-in-revit-in-5-minutes/</loc>
+		<lastmod>2026-12-29T13:49:19+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://bimandbeam.com/2023/01/sync-revit-schedules-with-excel-or-ms-access/</loc>
+		<lastmod>2026-12-29T13:49:19+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://bimandbeam.com/2024/10/geometry-in-the-file-dwg-has-extents-greater-than-20-miles-33-km-revit/</loc>
+		<lastmod>2026-12-29T13:49:19+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://bimandbeam.com/2024/11/element-slightly-off-axis-revit/</loc>
+		<lastmod>2026-12-29T13:49:19+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://bimandbeam.com/2024/11/identical-instances-in-the-same-place-revit/</loc>
+		<lastmod>2026-12-29T13:49:19+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://bimandbeam.com/2024/11/revit-warnings/</loc>
+		<lastmod>2026-12-29T13:49:19+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://bimandbeam.com/2024/11/slightly-off-axis-and-may-cause-inaccuracies-warning-in-revit/</loc>
+		<lastmod>2026-12-29T13:49:19+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://bimandbeam.com/2025/04/revit-sync-analyzer/</loc>
+		<lastmod>2026-12-29T13:49:19+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://bimandbeam.com/2025/07/global-bim-arket-is-exploding/</loc>
+		<lastmod>2026-12-29T13:49:19+00:00</lastmod>
+	</url>
+	<url>
 		<loc>https://bimandbeam.com/blog/</loc>
 		<lastmod>2026-12-29T10:43:48+00:00</lastmod>
 	</url>
@@ -26,10 +78,6 @@
 	</url>
 	<url>
 		<loc>https://bimandbeam.com/2024/11/bim-and-gis-integration/</loc>
-		<lastmod>2026-12-29T09:40:02+00:00</lastmod>
-	</url>
-	<url>
-		<loc>https://bimandbeam.com/2024/11/slightly-off-axis-and-may-cause-inaccuracies-warning-in-revit/</loc>
 		<lastmod>2026-12-29T09:40:02+00:00</lastmod>
 	</url>
 	<url>
@@ -101,10 +149,6 @@
 		<lastmod>2026-10-20T12:53:28+00:00</lastmod>
 	</url>
 	<url>
-		<loc>https://bimandbeam.com/2022/01/bim-3d-coordination-history-workflow-html/</loc>
-		<lastmod>2026-10-20T12:53:28+00:00</lastmod>
-	</url>
-	<url>
 		<loc>https://bimandbeam.com/2022/01/bim-vs-vdc-similarities-and-differences-html/</loc>
 		<lastmod>2026-10-20T12:53:28+00:00</lastmod>
 	</url>
@@ -138,10 +182,6 @@
 	</url>
 	<url>
 		<loc>https://bimandbeam.com/2022/02/free-bim-engineering-mep-architecture-ebooks-html/</loc>
-		<lastmod>2026-10-20T12:53:28+00:00</lastmod>
-	</url>
-	<url>
-		<loc>https://bimandbeam.com/2022/02/what-is-workset-in-revit-html/</loc>
 		<lastmod>2026-10-20T12:53:28+00:00</lastmod>
 	</url>
 	<url>
@@ -229,15 +269,7 @@
 		<lastmod>2026-10-20T12:53:28+00:00</lastmod>
 	</url>
 	<url>
-		<loc>https://bimandbeam.com/2022/12/iso-19650-bim-steps-of-implementation/</loc>
-		<lastmod>2026-10-20T12:53:28+00:00</lastmod>
-	</url>
-	<url>
 		<loc>https://bimandbeam.com/2022/12/revit-design-option-bim-modeling/</loc>
-		<lastmod>2026-10-20T12:53:28+00:00</lastmod>
-	</url>
-	<url>
-		<loc>https://bimandbeam.com/2022/12/scope-box-greyed-out-revit-in-view-property/</loc>
 		<lastmod>2026-10-20T12:53:28+00:00</lastmod>
 	</url>
 	<url>
@@ -245,35 +277,11 @@
 		<lastmod>2026-10-20T12:53:28+00:00</lastmod>
 	</url>
 	<url>
-		<loc>https://bimandbeam.com/2023/01/create-exploded-axo-in-revit-in-5-minutes/</loc>
-		<lastmod>2026-10-20T12:53:28+00:00</lastmod>
-	</url>
-	<url>
 		<loc>https://bimandbeam.com/2023/01/export-from-archicad-to-revit-step-by-step/</loc>
 		<lastmod>2026-10-20T12:53:28+00:00</lastmod>
 	</url>
 	<url>
-		<loc>https://bimandbeam.com/2023/01/sync-revit-schedules-with-excel-or-ms-access/</loc>
-		<lastmod>2026-10-20T12:53:28+00:00</lastmod>
-	</url>
-	<url>
-		<loc>https://bimandbeam.com/2024/10/geometry-in-the-file-dwg-has-extents-greater-than-20-miles-33-km-revit/</loc>
-		<lastmod>2026-10-20T12:53:28+00:00</lastmod>
-	</url>
-	<url>
-		<loc>https://bimandbeam.com/2024/11/element-slightly-off-axis-revit/</loc>
-		<lastmod>2026-10-20T12:53:28+00:00</lastmod>
-	</url>
-	<url>
-		<loc>https://bimandbeam.com/2024/11/identical-instances-in-the-same-place-revit/</loc>
-		<lastmod>2026-10-20T12:53:28+00:00</lastmod>
-	</url>
-	<url>
 		<loc>https://bimandbeam.com/2024/11/revit-best-practices/</loc>
-		<lastmod>2026-10-20T12:53:28+00:00</lastmod>
-	</url>
-	<url>
-		<loc>https://bimandbeam.com/2024/11/revit-warnings/</loc>
 		<lastmod>2026-10-20T12:53:28+00:00</lastmod>
 	</url>
 	<url>
@@ -325,19 +333,11 @@
 		<lastmod>2026-10-20T12:53:28+00:00</lastmod>
 	</url>
 	<url>
-		<loc>https://bimandbeam.com/2025/04/revit-sync-analyzer/</loc>
-		<lastmod>2026-10-20T12:53:28+00:00</lastmod>
-	</url>
-	<url>
 		<loc>https://bimandbeam.com/2025/05/cout-modele-revit-malade-optimisation-performance/</loc>
 		<lastmod>2026-10-20T12:53:28+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://bimandbeam.com/2025/07/autodesk-new-cloud-data-centers/</loc>
-		<lastmod>2026-10-20T12:53:28+00:00</lastmod>
-	</url>
-	<url>
-		<loc>https://bimandbeam.com/2025/07/global-bim-arket-is-exploding/</loc>
 		<lastmod>2026-10-20T12:53:28+00:00</lastmod>
 	</url>
 	<url>
